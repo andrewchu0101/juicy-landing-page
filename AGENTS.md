@@ -1,6 +1,6 @@
 # Juicy Landing Page —— agent 工作規則
 
-> 來源：`agent-templates/AGENTS.safe.md`。與 `CLAUDE.md`（初始化與協作流程）、`CODING_STANDARD.md`（程式碼規範）並用。
+> 來源：`D:/Project/home-repo/templates/agent-templates/AGENTS.safe.md`。與 `CLAUDE.md`（初始化與協作流程）、`CODING_STANDARD.md`（程式碼規範）並用。
 > 標示「待確認」的欄位，等技術棧決定後再填。
 
 ## 規格在哪

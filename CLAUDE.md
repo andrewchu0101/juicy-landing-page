@@ -165,7 +165,7 @@
 | 受保護目錄、公開契約與生命週期限制 | 待確認 |
 | 格式、Lint、型別檢查與測試設定位置 | 待確認 |
 | 打包、部署與 CI 要求 | 部署在 Vercel，透過 GitHub 原始碼庫（`andrewchu0101/juicy-landing-page`）做 CI/CD（2026-11-09 決定）；設定細節待 SAD；授權為 MIT（商標與專案識別保留專屬權利，Brief D-01 已決）；LICENSE 檔案與商標聲明加入前不公開上線（見 `docs/01-brief.md` D-10、R-11） |
-| 需求、架構與交接文件 | 範本在 `docs-templates/`，實際文件放 `docs/`（尚未建立） |
-| 範本與守衛 | `docs-templates/`、`agent-templates/`、`.claude/hooks/`（guard-git／guard-secrets，需要 `jq`）、`.mcp.json`；來源與授權見 `THIRD-PARTY-NOTICES.md` |
+| 需求、架構與交接文件 | 範本在 `D:/Project/home-repo/templates/docs-templates/`，實際文件放 `docs/`（尚未建立） |
+| 範本與守衛 | `D:/Project/home-repo/templates/docs-templates/`、`D:/Project/home-repo/templates/agent-templates/`、`.claude/hooks/`（guard-git／guard-secrets，需要 `jq`）、`.mcp.json`；來源與授權見 `THIRD-PARTY-NOTICES.md` |
 
 分支、HEAD、當前進度與測試結果屬於變動狀態，放在交接紀錄；不要寫成永久有效的專案規定。
